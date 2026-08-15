@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lanhu": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "mcp-lanhu"],
+      "env": {
+        "LANHU_COOKIE": "${env:LANHU_COOKIE}"
+      }
+    }
+  }
+}
